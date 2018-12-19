@@ -14,4 +14,4 @@
 ![Planning Session three](https://raw.githubusercontent.com/lucafrancesc/acebook-unicorns/master/photos/20181217_164207.jpg)
 
 ### Retrospective: 
-
+We got together to discuss how the day went and how we felt about our team process.
