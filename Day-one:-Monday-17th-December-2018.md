@@ -1,5 +1,3 @@
-## Day one: Monday 17th December 2018
-
 ### Planning Session:
 
 * Within our first planning session we established our team name - **Team Unicorn**.    
