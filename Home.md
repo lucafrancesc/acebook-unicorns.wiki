@@ -5,7 +5,7 @@ Each day consisted of:
 * Afternoon Stand-up at 1:45pm
 * Retro at the end of th day
 
-We had sprint planning at the start of each sprint.
-We had review sessions and demo's to ensure everyone knows how everything within the project works
-We ensured that everyone in the team reviewed each PR - leaving comments as appropriate.         
+We had sprint planning at the start of each sprint.          
+We had review sessions and demo's to ensure everyone knows how everything within the project works.           
+We ensured that everyone in the team reviewed each PR - leaving comments as appropriate.                
 
