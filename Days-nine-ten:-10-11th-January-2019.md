@@ -1,0 +1,2 @@
+## The second 2-days sprint.
+After the MVP reached after the first 2-days sprint we spend the remaining time fixing bugs (HTML, CSS, Ruby on Rails and update the RSPEC), updating the wiki and the missing information on the readme, adding the badges.
