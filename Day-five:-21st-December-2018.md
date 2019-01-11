@@ -1,0 +1,1 @@
+Luca and Elly finished the second 2 days sprint MVP which included the creation of posts and comments.
